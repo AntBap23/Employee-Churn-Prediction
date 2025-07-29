@@ -1,127 +1,114 @@
 
-# Employee Churn Prediction
+# Employee Churn Prediction 🧠📉
 
-This project uses historical HR data and machine learning to predict employee attrition. It includes a predictive model built in Python and an interactive Tableau dashboard for visualizing churn risk by department and job role. The goal is to support HR teams with data-driven insights for proactive retention planning and workforce strategy.
+[![Streamlit App](https://img.shields.io/badge/Live%20App-Streamlit-success)](https://antbap-employee-churn-prediction.streamlit.app/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
----
-
-## 🧠 Project Summary
-
-- **Problem**: High employee turnover increases costs and disrupts operations.
-- **Solution**: Build a predictive model to flag potential attrition risks and visualize trends across departments.
-- **Approach**:
-  - Preprocessed and cleaned HR datasets
-  - Engineered features like tenure, performance, role, and engagement
-  - Trained classification models to predict likelihood of churn
-  - Visualized churn risk with Tableau dashboards
+This project predicts employee churn using an HR dataset and displays insights through a fully interactive [Streamlit dashboard](https://antbap-employee-churn-prediction.streamlit.app/). It applies machine learning models to forecast attrition risk and supports HR teams in making proactive decisions.
 
 ---
 
-## 📁 Project Structure
+## 🚀 Live Demo
 
-```
-
-employee-churn-prediction/
-│
-├── churn\_model.ipynb       # Jupyter notebook for model training and evaluation
-├── data/
-│   └── hr\_data.csv         # Sample HR dataset with employee features
-├── tableau\_dashboard.twbx  # Tableau workbook for churn risk visualization
-├── requirements.txt        # Python dependencies
-└── README.md               # Project documentation
-
-````
+🔗 **Launch the app**:  
+👉 [antbap-employee-churn-prediction.streamlit.app](https://antbap-employee-churn-prediction.streamlit.app/)
 
 ---
 
-## ⚙️ Technologies Used
+## 📂 Repository Overview
 
-- Python
-  - pandas, scikit-learn, matplotlib, seaborn
-- Tableau
-  - Interactive visualizations for HR analytics
-- Jupyter Notebook
+| File/Folder               | Description |
+|--------------------------|-------------|
+| `HR_Data.csv`            | Original HR dataset. |
+| `HR_Data_engineered.csv` | Preprocessed and feature-engineered dataset. |
+| `eda.ipynb`              | Exploratory Data Analysis (EDA) notebook. |
+| `churn_model.ipynb`      | Model training, evaluation, and saving logic. |
+| `model.pkl`              | Trained classification model used for predictions. |
+| `churn_data.pkl`         | Cleaned dataset used in the Streamlit app. |
+| `app.py`                 | Streamlit web app for churn prediction. |
+| `insights.txt`           | Key findings from data analysis and model interpretation. |
+| `requirements.txt`       | Python dependencies. |
+| `testing.ipynb`          | Additional test scripts for validation and debugging. |
+| `README.md`              | Project overview and instructions. |
+| `LICENSE`                | MIT License. |
 
 ---
 
-## 📦 Installation
+## 🧠 Features
+
+- Clean UI with three key sections:  
+  **Data Exploration**, **Predict Churn**, **Insights**
+- Upload your own HR data (optional)
+- Predict if an employee is at risk of leaving
+- Visual insights into department-wise and salary-based churn
+- Correlation and feature importance visuals
+
+---
+
+## 🛠️ Tech Stack
+
+- **Python**
+- **scikit-learn**
+- **pandas / numpy**
+- **Streamlit** for UI
+- **Matplotlib / Seaborn** for visualizations
+- **Jupyter Notebooks** for modeling & EDA
+
+---
+
+## 📦 Setup Instructions
 
 1. Clone the repository:
+   ```bash
+   git clone https://github.com/AntBap23/Employee-Churn-Prediction.git
+   cd Employee-Churn-Prediction
 
-```bash
-git clone https://github.com/yourusername/employee-churn-prediction.git
-cd employee-churn-prediction
-````
 
-2. Install Python dependencies:
+2. (Optional) Create a virtual environment:
 
-```bash
-pip install -r requirements.txt
-```
+   ```bash
+   python3 -m venv venv
+   source venv/bin/activate  # or venv\Scripts\activate on Windows
+   ```
 
----
+3. Install dependencies:
 
-## ▶️ How to Run
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-1. Open and run the `churn_model.ipynb` notebook to explore:
+4. Run the Streamlit app:
 
-   * Data preprocessing
-   * Model training and testing
-   * Evaluation metrics and feature importance
-
-2. Open `tableau_dashboard.twbx` in Tableau Desktop to interact with the visual dashboard:
-
-   * View churn risk by department, role, or performance
-   * Drill down to individual-level insights
+   ```bash
+   streamlit run app.py
+   ```
 
 ---
 
-## 📊 Key Features
+## 📊 Example Visuals
 
-* **Attrition Classification**: Predict whether an employee is at risk of leaving.
-* **Feature Engineering**: Incorporates tenure, performance ratings, engagement, job role, and satisfaction.
-* **Model Evaluation**: Uses accuracy, precision, recall, and confusion matrix to evaluate performance.
-* **HR Dashboard**: Offers actionable insights on team-level risk for proactive intervention.
-
----
-
-## 🔍 Insights & Use Cases
-
-* Identify departments or job roles with elevated churn risk
-* Enable early retention planning for high-risk employees
-* Support HR strategy with visual and statistical evidence
+* Heatmaps for feature correlation
+* Department-level churn breakdowns
+* Predictive model output with class probability
+* Churn by salary level, satisfaction, evaluation, and more
 
 ---
 
-## 📈 Sample KPIs
-
-| Metric                | Description                                  |
-| --------------------- | -------------------------------------------- |
-| Churn Probability     | Likelihood score output by ML model          |
-| High-Risk Departments | Departments with highest predicted attrition |
-| Avg Tenure (Churned)  | Average length of stay for churned employees |
-| Precision/Recall      | Evaluation metrics for model performance     |
-
----
-
-## 🛠️ Future Enhancements
-
-* Integrate real-time employee data pipeline
-* Deploy model via Flask or FastAPI with a REST endpoint
-* Add survey-based engagement features (if available)
-
----
-
-## 📄 License
-
-This project is intended for academic and research purposes.
-
----
-
-## 👤 Author
+## 📬 Contact
 
 **Anthony Baptiste**
-[LinkedIn](https://www.linkedin.com/in/anthony-baptiste00)
-[Portfolio](https://antbap23.github.io/portfolio)
+📧 [AnthonyBaptiste00@gmail.com](mailto:AnthonyBaptiste00@gmail.com)
+📍 Bolingbrook, IL
+🔗 [LinkedIn](https://www.linkedin.com/in/anthony-baptiste-niustudent)
+
+---
+
+## 📝 License
+
+This project is licensed under the [MIT License](./LICENSE).
+
+
+
+
 
 
