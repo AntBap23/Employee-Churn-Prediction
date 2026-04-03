@@ -1,114 +1,46 @@
+# Employee Attrition HR Dashboard
 
-# Employee Churn Prediction 🧠📉
+This project turns an employee churn model into a Streamlit HR dashboard for exploring attrition trends, reviewing workforce risk, and scoring individual employee profiles.
 
-[![Streamlit App](https://img.shields.io/badge/Live%20App-Streamlit-success)](https://antbap-employee-churn-prediction.streamlit.app/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+## What’s Included
 
-This project predicts employee churn using an HR dataset and displays insights through a fully interactive [Streamlit dashboard](https://antbap-employee-churn-prediction.streamlit.app/). It applies machine learning models to forecast attrition risk and supports HR teams in making proactive decisions.
+- `app.py`: Streamlit dashboard for HR analytics and churn prediction
+- `HR_Data_engineered.csv`: engineered dataset used by the app
+- `model.pkl`: trained churn prediction model
+- `insights.txt`: model findings and recommendations shown in the final tab
+- `requirements.txt`: Python dependencies
+- `HR_Data.csv`: original source dataset kept for reference
+- `eda.ipynb`: exploratory analysis notebook
+- `churn_model.ipynb`: model training notebook
+- `testing.ipynb`: validation and experimentation notebook
 
----
+## Dashboard Sections
 
-## 🚀 Live Demo
+- `Overview`: executive KPIs, attrition snapshot, and salary risk summary
+- `Workforce Analysis`: department risk, tenure patterns, and HR watchlist views
+- `Retention Simulator`: employee-level churn scoring with likely risk drivers
+- `Model & Findings`: model summary, headline metrics, and written findings
 
-🔗 **Launch the app**:  
-👉 [antbap-employee-churn-prediction.streamlit.app](https://antbap-employee-churn-prediction.streamlit.app/)
+## Run Locally
 
----
+1. Create and activate a virtual environment if you want an isolated setup.
+2. Install dependencies:
 
-## 📂 Repository Overview
+```bash
+pip install -r requirements.txt
+```
 
-| File/Folder               | Description |
-|--------------------------|-------------|
-| `HR_Data.csv`            | Original HR dataset. |
-| `HR_Data_engineered.csv` | Preprocessed and feature-engineered dataset. |
-| `eda.ipynb`              | Exploratory Data Analysis (EDA) notebook. |
-| `churn_model.ipynb`      | Model training, evaluation, and saving logic. |
-| `model.pkl`              | Trained classification model used for predictions. |
-| `churn_data.pkl`         | Cleaned dataset used in the Streamlit app. |
-| `app.py`                 | Streamlit web app for churn prediction. |
-| `insights.txt`           | Key findings from data analysis and model interpretation. |
-| `requirements.txt`       | Python dependencies. |
-| `testing.ipynb`          | Additional test scripts for validation and debugging. |
-| `README.md`              | Project overview and instructions. |
-| `LICENSE`                | MIT License. |
+3. Start the app:
 
----
+```bash
+streamlit run app.py
+```
 
-## 🧠 Features
+## Notes
 
-- Clean UI with three key sections:  
-  **Data Exploration**, **Predict Churn**, **Insights**
-- Upload your own HR data (optional)
-- Predict if an employee is at risk of leaving
-- Visual insights into department-wise and salary-based churn
-- Correlation and feature importance visuals
+- The app currently reads from `HR_Data_engineered.csv`, `model.pkl`, and `insights.txt`.
+- The notebooks are retained for analysis and training history, but they are not required to run the dashboard.
 
----
-
-## 🛠️ Tech Stack
-
-- **Python**
-- **scikit-learn**
-- **pandas / numpy**
-- **Streamlit** for UI
-- **Matplotlib / Seaborn** for visualizations
-- **Jupyter Notebooks** for modeling & EDA
-
----
-
-## 📦 Setup Instructions
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/AntBap23/Employee-Churn-Prediction.git
-   cd Employee-Churn-Prediction
-
-
-2. (Optional) Create a virtual environment:
-
-   ```bash
-   python3 -m venv venv
-   source venv/bin/activate  # or venv\Scripts\activate on Windows
-   ```
-
-3. Install dependencies:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. Run the Streamlit app:
-
-   ```bash
-   streamlit run app.py
-   ```
-
----
-
-## 📊 Example Visuals
-
-* Heatmaps for feature correlation
-* Department-level churn breakdowns
-* Predictive model output with class probability
-* Churn by salary level, satisfaction, evaluation, and more
-
----
-
-## 📬 Contact
-
-**Anthony Baptiste**
-📧 [AnthonyBaptiste00@gmail.com](mailto:AnthonyBaptiste00@gmail.com)
-📍 Bolingbrook, IL
-🔗 [LinkedIn](https://www.linkedin.com/in/anthony-baptiste-niustudent)
-
----
-
-## 📝 License
+## License
 
 This project is licensed under the [MIT License](./LICENSE).
-
-
-
-
-
-
